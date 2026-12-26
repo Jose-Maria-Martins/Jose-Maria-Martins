@@ -17,6 +17,7 @@ Marathoner when I'm not at a keyboard (3:51 in my first race).
 ### Projects
 
 - **[Pons](https://github.com/Jose-Maria-Martins/pons)**: connect your Garmin to Claude or ChatGPT and use AI as your coach. Every run, every night, every heartbeat, one question away.
+- **[Garret](https://github.com/Jose-Maria-Martins/garret)**: see the sites, files and commands Claude Code touches on your computer, then get your agents' week back as a Wrapped. Written in Go, and your data never leaves your machine.
 - **[Heads-Up Poker Bot](https://github.com/Jose-Maria-Martins/headsuptexashva)**: a C++ poker engine with Python bots (CFR included) and reproducible benchmarks, built to study decisions under uncertainty. Made on exchange at Hogeschool van Amsterdam.
 
 
@@ -30,6 +31,8 @@ Marathoner when I'm not at a keyboard (3:51 in my first race).
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ---
@@ -45,7 +48,7 @@ Marathoner when I'm not at a keyboard (3:51 in my first race).
 ### At the moment
 
 - 📖 Reading *Why Nations Fail* — Acemoglu & Robinson
-- 🔧 Building Pons on Cloudflare Workers
+- 🔧 Building Pons on Cloudflare Workers and Garret in Go
 - 📊 Building quant models at the Portfolio Management Club
 
 ---
