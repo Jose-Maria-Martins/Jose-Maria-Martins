@@ -1,4 +1,4 @@
-# José Martins
+# José Maria Martins
 
 **MSc Finance @ Nova SBE** · **CS Engineering @ ISCTE** · ex-PM Intern @ Cloudflare
 
@@ -8,7 +8,7 @@ I like to build things.
 
 Spent the summer as a Product Manager Intern @ Cloudflare, on the Zero Trust team, where I shipped DLP [Test Scan](https://developers.cloudflare.com/cloudflare-one/data-loss-prevention/test-scan/) and [Passive Detection](https://developers.cloudflare.com/cloudflare-one/data-loss-prevention/passive-detection/).
 
-Before that, iOS engineering intern at [Aptoide](https://aptoide.com), where I built CloudGaming for iOS from scratch, and co-founder of [Younger next Year | by echoo](https://open.spotify.com/show/1UnNlUnbdcPq5VM05WhFXG): an AI-produced podcast with Dr. Manuel Pinto Coelho that hit 15k plays in its first month.
+Before that, iOS engineering intern at [Aptoide](https://aptoide.com), where I built CloudGaming for iOS from scratch, and co-founder of [Younger Next Year, by Echoo](https://open.spotify.com/show/1UnNlUnbdcPq5VM05WhFXG): an AI-produced podcast with Dr. Manuel Pinto Coelho that hit 15k plays in its first month.
 
 Marathoner when I'm not at a keyboard (3:51 in my first race).
 
@@ -39,9 +39,10 @@ Marathoner when I'm not at a keyboard (3:51 in my first race).
 
 ### Exploring
 
-- **LLMs & Neural Networks** — how models are built, fine-tuned, and deployed at scale
-- **Distributed Systems** — consistency, fault tolerance, and the tradeoffs that make infrastructure interesting
-- **Quant Strategies** — turning signals into portfolios, from factor models to risk-adjusted allocation
+- **AI agents and security**: what agents do on your computer, and how to keep them under control
+- **MCP servers**: giving AI assistants real data to work with, like Pons does with Garmin
+- **Quant strategies**: right now, a natural gas spread built from storage and weather data
+- **LLMs**: how models are built, trained and deployed
 
 ---
 
